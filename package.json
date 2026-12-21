@@ -52,7 +52,7 @@
     "jest-util": "30.5.1",
     "webpack-cli": "^7.3.1",
     "webpack-dev-server": "6.2.1",
-    "webpack": "5.113.0"
+    "webpack": "5.114.1"
   },
   "engines": {
     "node": ">=22.0.0",
