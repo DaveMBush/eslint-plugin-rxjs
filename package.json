@@ -10,7 +10,7 @@
   },
   "private": true,
   "dependencies": {
-    "@typescript-eslint/utils": "8.73.0",
+    "@typescript-eslint/utils": "8.76.0",
     "ts-api-utils": "^2.5.0",
     "tslib": "^2.9.1"
   },
